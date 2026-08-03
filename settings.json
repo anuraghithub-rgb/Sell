@@ -1,0 +1,11 @@
+{
+  "prices": {
+    "5hr": 5,
+    "1d": 10,
+    "7d": 50,
+    "15d": 100,
+    "30d": 180,
+    "60d": 300
+  },
+  "payment_details": "Pay to UPI: example@upi / Bank: 1234567890"
+}
